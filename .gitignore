@@ -1,0 +1,13 @@
+# Ocultar o ambiente virtual (nunca deve ir para o GitHub)
+venv/
+.venv/
+
+# Ocultar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ocultar o banco de dados local e o relatório final de Excel
+# (O recrutador deve baixar o código e rodar ele mesmo, não ver o seu resultado estático)
+*.db
+*.xlsx
+.DS_Store
